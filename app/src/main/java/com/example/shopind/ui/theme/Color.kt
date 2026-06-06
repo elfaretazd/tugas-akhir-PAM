@@ -1,0 +1,63 @@
+package com.example.shopind.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// ShopInd Brand Colors — Emerald/Teal palette
+val ShopIndGreen = Color(0xFF10B981)
+val ShopIndGreenDark = Color(0xFF059669)
+val ShopIndGreenLight = Color(0xFF34D399)
+val ShopIndTeal = Color(0xFF14B8A6)
+
+// Light theme
+val md_theme_light_primary = Color(0xFF0D9373)
+val md_theme_light_onPrimary = Color(0xFFFFFFFF)
+val md_theme_light_primaryContainer = Color(0xFFA7F3D0)
+val md_theme_light_onPrimaryContainer = Color(0xFF00201A)
+val md_theme_light_secondary = Color(0xFF4B6358)
+val md_theme_light_onSecondary = Color(0xFFFFFFFF)
+val md_theme_light_secondaryContainer = Color(0xFFCDE8DA)
+val md_theme_light_onSecondaryContainer = Color(0xFF072017)
+val md_theme_light_tertiary = Color(0xFF3F6374)
+val md_theme_light_onTertiary = Color(0xFFFFFFFF)
+val md_theme_light_tertiaryContainer = Color(0xFFC3E8FC)
+val md_theme_light_onTertiaryContainer = Color(0xFF001E2B)
+val md_theme_light_error = Color(0xFFBA1A1A)
+val md_theme_light_onError = Color(0xFFFFFFFF)
+val md_theme_light_errorContainer = Color(0xFFFFDAD6)
+val md_theme_light_onErrorContainer = Color(0xFF410002)
+val md_theme_light_background = Color(0xFFF5FBF7)
+val md_theme_light_onBackground = Color(0xFF191C1A)
+val md_theme_light_surface = Color(0xFFF5FBF7)
+val md_theme_light_onSurface = Color(0xFF191C1A)
+val md_theme_light_surfaceVariant = Color(0xFFDBE5DE)
+val md_theme_light_onSurfaceVariant = Color(0xFF404943)
+val md_theme_light_outline = Color(0xFF707973)
+
+// Dark theme
+val md_theme_dark_primary = Color(0xFF6EE7B7)
+val md_theme_dark_onPrimary = Color(0xFF003829)
+val md_theme_dark_primaryContainer = Color(0xFF00513C)
+val md_theme_dark_onPrimaryContainer = Color(0xFFA7F3D0)
+val md_theme_dark_secondary = Color(0xFFB2CCBF)
+val md_theme_dark_onSecondary = Color(0xFF1D352B)
+val md_theme_dark_secondaryContainer = Color(0xFF334B41)
+val md_theme_dark_onSecondaryContainer = Color(0xFFCDE8DA)
+val md_theme_dark_tertiary = Color(0xFFA7CCE0)
+val md_theme_dark_onTertiary = Color(0xFF0B3444)
+val md_theme_dark_tertiaryContainer = Color(0xFF264B5C)
+val md_theme_dark_onTertiaryContainer = Color(0xFFC3E8FC)
+val md_theme_dark_error = Color(0xFFFFB4AB)
+val md_theme_dark_onError = Color(0xFF690005)
+val md_theme_dark_errorContainer = Color(0xFF93000A)
+val md_theme_dark_onErrorContainer = Color(0xFFFFDAD6)
+val md_theme_dark_background = Color(0xFF0F1512)
+val md_theme_dark_onBackground = Color(0xFFE1E3DF)
+val md_theme_dark_surface = Color(0xFF0F1512)
+val md_theme_dark_onSurface = Color(0xFFE1E3DF)
+val md_theme_dark_surfaceVariant = Color(0xFF404943)
+val md_theme_dark_onSurfaceVariant = Color(0xFFBFC9C2)
+val md_theme_dark_outline = Color(0xFF89938D)
+
+// Status colors
+val AvailableGreen = Color(0xFF22C55E)
+val UnavailableRed = Color(0xFFEF4444)
